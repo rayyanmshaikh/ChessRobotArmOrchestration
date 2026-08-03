@@ -1,0 +1,12 @@
+[submodule "ArmVisionService"]
+	path = ArmVisionService
+	url = https://github.com/rayyanmshaikh/ArmVisionService.git
+[submodule "ArmGameEngineService"]
+	path = ArmGameEngineService
+	url = https://github.com/rayyanmshaikh/ArmGameEngineService.git
+[submodule "ArmFirmware"]
+	path = ArmFirmware
+	url = https://github.com/rayyanmshaikh/ArmFirmware.git
+[submodule "ArmControllerService"]
+	path = ArmControllerService
+	url = https://github.com/rayyanmshaikh/ArmControllerService.git
