@@ -1,6 +1,8 @@
 # ChessRobotArmOrchestration
 Centralization of all microservice's docker containers to run the chess playing robot arm.
 
+**Note:** Current implementation only supports computer vision to view the chessboard and play against a Stockfish AI. Arduino robot arm implementation to follow soon.
+
 ![Move Detection](assets/InitialArm.jpg)
 
 
